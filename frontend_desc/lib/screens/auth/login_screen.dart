@@ -20,7 +20,7 @@ class LoginScreen extends StatefulWidget {
 class _LoginScreenState extends State<LoginScreen> {
   static const _bg =
       'asset/Luxury Tropical Villa Resort by the Pool.png';
-  static const _logo = 'asset/amad.png';
+  static const _logo = 'asset/bosala.png';
   static const _devLogo = 'asset/bosala.png';
 
   static const _blue = Color(0xFF2575FC);
@@ -333,7 +333,7 @@ class _LoginCard extends StatelessWidget {
             ),
             const SizedBox(height: 4),
             Text(
-              'شركة عماد سكر',
+             'شركة دقة البوصلة',
               style: AppFonts.style(
                 fontSize: 28,
                 fontWeight: FontWeight.w800,

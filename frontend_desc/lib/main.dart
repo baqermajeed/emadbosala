@@ -63,7 +63,7 @@ class EmadCrmApp extends StatelessWidget {
         ),
       ],
       child: MaterialApp(
-        title: 'Emad CRM',
+        title: 'CRM مبيعات المجمعات السكنية',
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
         locale: const Locale('ar'),

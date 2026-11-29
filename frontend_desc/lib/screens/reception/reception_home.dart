@@ -450,7 +450,7 @@ class _Sidebar extends StatelessWidget {
   final ValueChanged<int> onSelect;
 
   static const _logo =
-      'asset/Premium Gold and Teal Real Estate Emblem.png';
+      'asset/bosala.png';
 
   static const _items = [
     ('dc_home', 'الصفحة الرئيسية'),
@@ -540,7 +540,7 @@ class _Sidebar extends StatelessWidget {
                   child: Column(
                     children: [
                       Text(
-                        'عماد سكر',
+                        'شركة دقة البوصلة',
                         textAlign: TextAlign.center,
                         style: GoogleFonts.cairo(
                           fontSize: 22,

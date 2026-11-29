@@ -126,7 +126,9 @@ class _ApproveBookingDialogState extends State<ApproveBookingDialog> {
     if (mounted) {
       setState(() {
         _existingCustomer = found;
-        // ملف موجود → يجب اختيار النوع؛ ملف جديد → أول زيارة تلقائياً
+        // ملف موجود → يجب اختيار النو
+        //
+        //؛ ملف جديد → أول زيارة تلقائياً
         _visitType = found != null ? null : VisitType.first;
       });
     }

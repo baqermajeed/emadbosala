@@ -35,3 +35,5 @@ uploads/
 node_modules/
 website/node_modules/
 website/.next/
+
+frontend_desc.zip
